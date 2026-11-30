@@ -1,10 +1,10 @@
 {
   "created_by": "trader-broker",
-  "created_at": "2026-11-17T03:27:11Z",
+  "created_at": "2026-11-30T15:31:33Z",
   "status": "proposed",
   "paper": true,
   "note": "Flatten ticket. Nothing is placed until trader-risk passes it and you say yes in the chat.",
-  "source": "ticket.py flatten PRVA on 2026-11-16",
+  "source": "ticket.py flatten PRVA on 2026-11-30",
   "orders": [
     {
       "symbol": "PRVA",

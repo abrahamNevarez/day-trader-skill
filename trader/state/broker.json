@@ -145,6 +145,46 @@
       "qty": "14",
       "price": 25.04,
       "plain": "BUY 14 PRVA at 25.04"
+    },
+    {
+      "at": "2026-11-30T10:31:34-05:00",
+      "date": "2026-11-30",
+      "index": 1,
+      "fingerprint": "8b96b3f3f39ac095",
+      "symbol": "PRVA",
+      "side": "sell",
+      "qty": "14",
+      "kind": "exit",
+      "max_loss": null,
+      "stop": null,
+      "plain": "SELL 14 shares of PRVA, market order, good for today",
+      "status": "approved",
+      "reply": "Yes",
+      "paper": true,
+      "broker": "alpaca"
+    },
+    {
+      "at": "2026-11-30T10:31:45-05:00",
+      "date": "2026-11-30",
+      "index": 1,
+      "fingerprint": "8b96b3f3f39ac095",
+      "symbol": "PRVA",
+      "side": "sell",
+      "plain": "SELL 14 shares of PRVA, market order, good for today",
+      "status": "placed",
+      "qty": "14",
+      "kind": "exit",
+      "broker_order_id": "6d419c24-1a7b-4788-a0e3-77627014be40"
+    },
+    {
+      "at": "2026-11-30T10:31:45-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "PRVA",
+      "side": "sell",
+      "qty": "14",
+      "price": 25.73,
+      "plain": "SELL 14 PRVA at 25.73"
     }
   ]
 }
