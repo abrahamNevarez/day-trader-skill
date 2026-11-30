@@ -1,41 +1,43 @@
 {
   "date": "2026-11-30",
-  "now_new_york": "2026-11-30 10:31",
+  "now_new_york": "2026-11-30 10:35",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "PRVA",
-      "side": "sell",
-      "kind": "exit",
-      "amount": "14 shares",
-      "value_usd": null,
-      "entry_ref": null,
-      "entry_ref_from": null,
-      "stop": null,
-      "target": null,
-      "risk_per_share": null,
-      "max_loss": null,
-      "reward_risk": null,
-      "fingerprint": "8b96b3f3f39ac095",
+      "symbol": "NTSK",
+      "side": "buy",
+      "kind": "entry",
+      "amount": "12 shares",
+      "value_usd": 348.84,
+      "entry_ref": 29.07,
+      "entry_ref_from": "limit",
+      "stop": 28.53,
+      "target": 30.15,
+      "risk_per_share": 0.54,
+      "max_loss": 6.48,
+      "reward_risk": 2.0,
+      "fingerprint": "7791c8b4980d31ac",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
-      "info": []
+      "info": [
+        "entry 29.07 (the limit price), stop 28.53, target 30.15: risk 0.54 a share",
+        "max loss $6.48 (limit $7), reward:risk 2.00 (min 1)",
+        "today before this: 0 of 3 trades, $0 of $15 daily loss"
+      ]
     }
   ],
   "pass": 1,
   "block": 0,
-  "warnings": [
-    "no price for PRVA: valued at its cost basis $350.56"
-  ],
-  "cash_after": 161.41,
+  "warnings": [],
+  "cash_after": 172.79,
   "today": {
-    "orders_placed": 0,
+    "orders_placed": 1,
     "entries_placed": 0,
     "loss_at_risk": 0.0,
     "day_trades_5d": null
   },
-  "checked_at": "2026-11-30T15:31:33Z",
+  "checked_at": "2026-11-30T15:35:50Z",
   "orders_file": "trader/orders.json"
 }
