@@ -1,4 +1,17 @@
 {
-  "cash": 521.63,
-  "positions": []
+  "cash": 172.91,
+  "positions": [
+    {
+      "ticker": "NTSK",
+      "shares": 12.0,
+      "lots": [
+        {
+          "id": "NTSK-1",
+          "date": "2026-11-30",
+          "shares": 12.0,
+          "cost": 348.72
+        }
+      ]
+    }
+  ]
 }

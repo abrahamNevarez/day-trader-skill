@@ -217,6 +217,16 @@
       "max_loss": 6.48,
       "stop": 28.53,
       "broker_order_id": "f872bfcc-0265-43bd-b678-116801001092"
+    },
+    {
+      "at": "2026-11-30T10:53:10-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "NTSK",
+      "side": "buy",
+      "qty": "12",
+      "price": 29.06,
+      "plain": "BUY 12 NTSK at 29.06"
     }
   ]
 }
