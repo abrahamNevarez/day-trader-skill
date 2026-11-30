@@ -227,6 +227,16 @@
       "qty": "12",
       "price": 29.06,
       "plain": "BUY 12 NTSK at 29.06"
+    },
+    {
+      "at": "2026-11-30T14:34:06-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "NTSK",
+      "side": "sell",
+      "qty": "12",
+      "price": 28.52,
+      "plain": "SELL 12 NTSK at 28.52"
     }
   ]
 }
